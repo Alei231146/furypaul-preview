@@ -36,14 +36,13 @@ footer {padding:2rem 10vw; font-size:.75rem; line-height:1.7}
 <video class="hero-video" src="myitkyina-background.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
 
 <nav><a href="#top">FURY PAUL</a><a href="#about">About</a><span class="preview">Preview</span></nav>
-<video id="video" class="featured-video" src="fury-video.mp4" controls autoplay  playsinline aria-label="FURY PAUL video">Your browser does not support video.</video>
+
   
 <div class="identity"><p class="eyebrow">Myitkyina &middot; Kachin State</p><h1>FURY PAUL</h1><p class="domain">furypaul2025.com</p></div>
 <a class="scroll" href="#about">Discover &darr;</a></header><main>
 <section id="about"><p class="eyebrow">01 / Introduction</p><h2>Wi-Fi for your home</h2>
 <p>A place for customers to register for home Internet service.</p><p>Preview only &mdash; registration is not yet available.</p><p><a href="https://www.tiktok.com/@furygotfuture">TikTok: @furygotfuture</a></p></section>
-
-</main>
+<section id="video"><p class="eyebrow">02 / Video</p><h2>FURY PAUL</h2><video id="featured-video" controls playsinline preload="metadata" style="display:block;width:min(100%,560px);height:auto" src="fury-video.mp4" aria-label="FURY PAUL video">Your browser does not support video.</video></section><script>const featuredVideo = document.getElementById('featured-video'); const videoObserver = new IntersectionObserver((entries) => { if (entries[0].isIntersecting) { videoObserver.disconnect(); featuredVideo.play().catch(() => { featuredVideo.muted = true; featuredVideo.play().catch(() => {}); }); } }, {threshold: 0.5}); videoObserver.observe(featuredVideo);</script></main>
 
 
 <footer>
